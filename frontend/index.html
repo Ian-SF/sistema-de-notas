@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemas Nota</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    
+    <header class="cabecalho">
+        <h1>ANIME GRADE SYSTEM</h1>
+        <p>Gerenciamento de alunos e desempenho</p>
+    </header>
+
+    <section class="banner-anime">
+        <img src="https://wallpapercave.com/wp/wp10661508.jpg" alt="Jujutsu Kaisen">
+    </section>
+    
+    <div class="painel">
+
+        <div class="card">
+            <h2>Total de alunos</h2>
+            <p id="total-alunos">0</p>
+        </div>
+
+
+        <div class="card">
+            <h2>Aprovados</h2>
+            <p id="total-aprovados">0</p>
+        </div>
+
+        <div class="card">
+            <h2>Reprovados</h2>
+            <p id="total-reprovados">0</p>
+        </div>
+        <div class="card">
+            <h2>Média da turma</h2>
+            <p id="media-turma">0.0</p>
+        </div>
+
+    </div>
+
+    <div class="cadastro">
+
+        <h2>Cadastrar aluno</h2>
+
+        <input type="text" id="nome" placeholder="Nome do Aluno">
+
+        <input type="number" id="nota1" placeholder="Primeira nota">
+
+        <input type="number" id="nota2" placeholder="Segunda nota">
+
+        <button id="cadastrar">Cadastrar aluno</button>
+
+
+
+    </div>
+
+    <div class="lista-alunos">
+
+        <h2>Alunos cadastrados</h2>
+
+        <div class="tabela-container">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Nota 1</th>
+                    <th>Nota 2</th>
+                    <th>Média</th>
+                    <th>Situação</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+
+            <tbody id="lista-alunos">
+
+            </tbody>
+        </table>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
